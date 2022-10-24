@@ -4,7 +4,7 @@
 API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/jaeyoungh1/drink_cawfee/wiki/Database-Schema)
-Schema of the database.
+Image of the Database Schema
 
 ## [Features List](https://github.com/jaeyoungh1/drink_cawfee/Features-List)
 Details on the app features.
