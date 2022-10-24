@@ -1,3 +1,4 @@
+# MVP Features
 ## User Authentication
 * Users can create an account with a first name, last name, email address, and password.
 * Users can log in to an existing account with valid credentials.
@@ -22,3 +23,18 @@
 * Search filters can be read.
 * Search filters can be updated.
 * Search filters can be removed/deleted.
+
+# Bonus Features
+## User Preferences
+* Session users can add preferences
+* Session users can read all of their preferences
+* Session users see coffees on the home page filtered based on their preferences
+* Session users can edit preferences.
+* Session users can edit preferences.
+
+## Review
+* Session users can add reviews to coffees
+* Session users can read reviews
+* Session users can edit their reviews
+* Session users can delete their reviews
+
