@@ -33,16 +33,11 @@
 * Session users can edit preferences.
 
 ## Cart
-* Session users can add coffee to their cart
-* Session users can read all of their cart coffees.
-* Session users can update their cart.
-* Session users can delete items in their cart.
-* Session users can checkout their cart.
-//read = dedicated page to see orders already made (history);
-//create = checkout cart
-//update = edit order within a timespan (quantity of order, delivery address, delivery instructions)
-//delete = canceling order within a timespan (eg 5 hrs, interact w date object (default date compared against date.now))
-//local storage not necessary for cart (but simpler) will db persist cart across multiple devices
+* Session users can checkout their purchases to add to their purchase history
+* Session users can read all of their previous orders and purchases
+* Session users can update their purchase details within a specific timeframe after ordering
+* Session users can cancel their purchase within a specific timeframe after ordering
+
 
 ## User Profile
 * Session users can add profile pic
