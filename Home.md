@@ -6,7 +6,7 @@ API routes used to interact with the database.
 ## [Database Schema](https://github.com/jaeyoungh1/drink_cawfee/wiki/Database-Schema)
 Image of the Database Schema
 
-## [Features List](https://github.com/jaeyoungh1/drink_cawfee/Features-List)
+## [Features List](https://github.com/jaeyoungh1/drink_cawfee/wiki/Features-List)
 Details on the app features.
 
 ## [Redux Store Shape](https://github.com/jaeyoungh1/drink_cawfee/wiki/Redux-Store-Shape)
