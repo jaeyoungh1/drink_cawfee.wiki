@@ -11,12 +11,12 @@
 * An authorized user can edit their coffee curation.
 * An authorized session user can delete their business.
 
-## Cart
-* Session users can add coffee to their cart
-* Session users can read all of their cart coffees.
-* Session users can update their cart.
-* Session users can delete items in their cart.
-* Session users can checkout their cart.
+## Review
+* Session users can add reviews to coffees
+* Session users can read reviews
+* Session users can edit their reviews
+* Session users can delete their reviews
+
 
 ## Search / Filter
 * Search filters can be created.
@@ -32,11 +32,17 @@
 * Session users can edit preferences.
 * Session users can edit preferences.
 
-## Review
-* Session users can add reviews to coffees
-* Session users can read reviews
-* Session users can edit their reviews
-* Session users can delete their reviews
+## Cart
+* Session users can add coffee to their cart
+* Session users can read all of their cart coffees.
+* Session users can update their cart.
+* Session users can delete items in their cart.
+* Session users can checkout their cart.
+//read = dedicated page to see orders already made (history);
+//create = checkout cart
+//update = edit order within a timespan (quantity of order, delivery address, delivery instructions)
+//delete = canceling order within a timespan (eg 5 hrs, interact w date object (default date compared against date.now))
+//local storage not necessary for cart (but simpler) will db persist cart across multiple devices
 
 ## User Profile
 * Session users can add profile pic
