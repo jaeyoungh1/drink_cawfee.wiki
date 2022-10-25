@@ -38,3 +38,7 @@
 * Session users can edit their reviews
 * Session users can delete their reviews
 
+## User Profile
+* Session users can add profile pic
+* Session users can add bio/self-description
+
