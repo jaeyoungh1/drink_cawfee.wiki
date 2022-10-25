@@ -53,30 +53,30 @@
   * When I'm on the /coffee/<int:id> page:
     * I can click "Delete" to permanently delete a Coffee I have curated.
       * So that when the coffee is no longer available for purchase, users are no longer able to see it.
-## Cart
-### Add to Cart
-* As a logged in user, I want to be able to add a new coffee to my cart. 
-  * When I'm on the /coffee or the /coffee/<int:id> page:
-    * I can add a coffee to my cart
-      * So that I can purchase it
-### Edit Cart
-* As a logged in user, I want to be able to edit the quantity of a coffee I have in my cart
-  * When I'm on the /cart page or any page:
-    * I can edit the quantity of a coffee I currently have in my cart.
-      * So that I can add or subtract the quantity of coffee I plan to purchase
-### Viewing Cart
-* As a logged in user, I want to be able to view my cart either on its own separate page or quickly on any page I'm on 
-  * If I’m a user and I'm on any page:
-    * I can click "Cart" icon to view everything I have added to my cart so far 
-      * So that I can review what I plan to purchase.
-  * If I’m a user and I'm on the cart page:
-    * I can view everything I have added to my cart so far 
-      * So that I can review what I plan to purchase.
-### Deleting from Cart
-* As a logged in user, I want to be able to delete a coffee in my cart by clicking a Delete button that appears to anything in my cart.
-  * When I'm on the /cart page, or /users/<int:id>/my-coffeees pages:
-    * I can click "Delete" to permanently delete a coffee from my cart.
-      * So that if can remove my coffee which I no longer intend to purchase from my cart 
+## Reviews
+### Add a Review
+* As a logged in user, I want to be able to add a new review to a coffee. 
+  * When I'm on the /coffee/<int:id> page:
+    * I can add a review to a coffee
+      * So that I can share my thoughts and opinions on the coffee
+### Edit Review
+* As a logged in user, I want to be able to edit the review I hae written
+  * When I'm on the /coffee/<int:id> page or /my-reviews page:
+    * I can edit the any review I have written
+      * So that I can fix any mistakes or change anything I didn't mean to write
+### Viewing Reviews
+* As a logged in user, I want to be able to recent reviews on every coffee, as well as my own reviews
+  * If I’m a user and I'm on the /my-reviews page:
+    * I can see and read all of my current reviews
+      * So that I can read all of my reviews.
+  * If I’m a user and I'm on the /coffee/<int:id> page:
+    * I can view the 10 most recent reviews written for a given coffee
+      * So that I can read what other people think about a given coffee
+### Deleting Reviews
+* As a logged in user, I want to be able to delete a review I have written by clicking a Delete button that appears next to any review I have written
+  * When I'm on the /my-reviews page, or /coffee/<int:id>/ pages:
+    * I can click "Delete" to permanently delete a review I have written
+      * So that if can remove any review I have written from the site 
 ## Search/Filter
 ### Create Search
 * As a logged in or logged out  user, I want to be able to create a new search for a coffee.
