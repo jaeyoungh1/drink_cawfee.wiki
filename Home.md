@@ -1,4 +1,4 @@
-# Welcome to the drink_cawfee wiki!
+# Welcome to the Cawfee wiki!
 
 ## [Backend API Documentation](https://github.com/jaeyoungh1/drink_cawfee/wiki/Backend-API-Documentation)
 API routes used to interact with the database.
