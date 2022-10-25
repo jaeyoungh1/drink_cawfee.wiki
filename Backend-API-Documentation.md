@@ -1,3 +1,4 @@
+🚧🚧 This section is still under construction. 🚧🚧
 ## User Authentication/Authorization
 ### All endpoints that require authentication and a current user to be logged in.
 - Request: Endpoints that require authentication
